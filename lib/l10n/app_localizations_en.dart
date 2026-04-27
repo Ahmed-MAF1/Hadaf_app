@@ -18,6 +18,27 @@ class AppLocalizationsEn extends AppLocalizations {
   String get welcome => 'Welcome to Hadaf';
 
   @override
+  String get days => 'days';
+
+  @override
+  String get times => 'Number of times the khatma';
+
+  @override
+  String get notifications => 'Notifications';
+
+  @override
+  String get app => 'App';
+
+  @override
+  String get appearance => 'Appearance';
+
+  @override
+  String get language => 'Language';
+
+  @override
+  String get settings => 'Settings';
+
+  @override
   String get assalamuAlaikum => 'Assalamu Alaikum,';
 
   @override
@@ -114,7 +135,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get done => 'Done';
 
   @override
-  String get mashaAllah => 'MashaAllah!';
+  String get mashaAllah => 'Masha\'Allah!';
 
   @override
   String get khatmaCompleted =>
@@ -136,7 +157,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get yourProgress => 'Your Progress';
 
   @override
-  String get completed => 'Completed';
+  String get completed => 'You completed';
 
   @override
   String get yourPlan => 'Your Plan';
@@ -202,7 +223,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get reset => 'Reset';
 
   @override
-  String get resetCounter => 'Reset Counter?';
+  String get resetCounter => 'Reset Counter';
 
   @override
   String get resetConfirm => 'Are you sure you want to reset the counter?';
@@ -229,9 +250,6 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get save => 'Save';
-
-  @override
-  String get settings => 'Settings';
 
   @override
   String get general => 'General';
@@ -293,9 +311,6 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get resetAllDataConfirm =>
       'This will reset all your progress including khatma count, current page, and tasbeeh counters. This action cannot be undone.';
-
-  @override
-  String get language => 'Language';
 
   @override
   String get languageSubtitle => 'Change app language';
@@ -367,7 +382,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get author => 'Author';
 
   @override
-  String get subhanAllah => 'SubhanAllah';
+  String get subhanAllah => 'Subhan Allah';
 
   @override
   String get alhamdulillah => 'Alhamdulillah';
@@ -397,5 +412,5 @@ class AppLocalizationsEn extends AppLocalizations {
       'Indeed, Allah will not change the condition of a people until they change what is in themselves.';
 
   @override
-  String get quranVerseSource => 'Surah Ar-Ra\'d: 11';
+  String get tap => 'TAP HERE';
 }

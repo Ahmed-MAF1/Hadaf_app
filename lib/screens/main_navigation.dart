@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'home_screen.dart';
+import 'settings_screen.dart';
+import 'prayer_times_screen.dart';
+import 'islamics_screen.dart';
 
 class MainNavigation extends StatefulWidget {
   const MainNavigation({super.key});
@@ -22,37 +26,33 @@ class _MainNavigationState extends State<MainNavigation> {
       _NavItemData(
         Icons.home_rounded,
         'Home',
-        const Center(
-          child: Text('Home Screen', style: TextStyle(color: Colors.white)),
-        ),
+        const HomeScreen(), 
       ),
       _NavItemData(
-        Icons.calendar_today_rounded,
-        'Planner',
-        const Center(
-          child: Text('Planner Screen', style: TextStyle(color: Colors.white)),
-        ),
+        Icons.menu_book_rounded, 
+        'Islamics',
+       const IslamicsScreen(),
       ),
       _NavItemData(
-        Icons.video_library_rounded,
-        'Videos',
-        const Center(
-          child: Text('Videos Screen', style: TextStyle(color: Colors.white)),
-        ),
+        Icons.access_time_filled_rounded,
+        'الأذان',
+        const PrayerTimesScreen(),
       ),
+  
       _NavItemData(
-        Icons.fingerprint_rounded,
-        'Tasbeeh',
+        Icons.menu_book_rounded, 
+        'Quran',
         const Center(
-          child: Text('Tasbeeh Screen', style: TextStyle(color: Colors.white)),
+          child: Text(
+            'Coming Soon: Quran Page',
+            style: TextStyle(color: Colors.white),
+          ),
         ),
       ),
       _NavItemData(
         Icons.settings_rounded,
         'Settings',
-        const Center(
-          child: Text('Settings Screen', style: TextStyle(color: Colors.white)),
-        ),
+        const SettingsScreen(), 
       ),
     ];
   }

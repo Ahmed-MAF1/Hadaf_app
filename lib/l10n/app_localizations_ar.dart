@@ -18,6 +18,27 @@ class AppLocalizationsAr extends AppLocalizations {
   String get welcome => 'مرحباً بك في هدف';
 
   @override
+  String get days => 'ايام';
+
+  @override
+  String get times => 'عدد مرات الخاتمه';
+
+  @override
+  String get notifications => 'الإشعارات';
+
+  @override
+  String get app => 'التطبيق';
+
+  @override
+  String get appearance => 'المظهر';
+
+  @override
+  String get language => 'اللغة';
+
+  @override
+  String get settings => 'الإعدادات';
+
+  @override
   String get assalamuAlaikum => 'السلام عليكم،';
 
   @override
@@ -230,9 +251,6 @@ class AppLocalizationsAr extends AppLocalizations {
   String get save => 'حفظ';
 
   @override
-  String get settings => 'الإعدادات';
-
-  @override
   String get general => 'عام';
 
   @override
@@ -291,9 +309,6 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get resetAllDataConfirm =>
       'سيؤدي هذا إلى إعادة تعيين جميع تقدمك بما في ذلك عدد الختمات والصفحة الحالية وعدادات التسبيح. لا يمكن التراجع عن هذا الإجراء.';
-
-  @override
-  String get language => 'اللغة';
 
   @override
   String get languageSubtitle => 'تغيير لغة التطبيق';
@@ -392,5 +407,5 @@ class AppLocalizationsAr extends AppLocalizations {
   String get quranVerse => 'إن الله لا يغير ما بقوم حتى يغيروا ما بأنفسهم.';
 
   @override
-  String get quranVerseSource => 'سورة الرعد: 11';
+  String get tap => 'اضغط';
 }

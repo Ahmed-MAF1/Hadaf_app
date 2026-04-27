@@ -116,6 +116,48 @@ abstract class AppLocalizations {
   /// **'Welcome to Hadaf'**
   String get welcome;
 
+  /// No description provided for @days.
+  ///
+  /// In en, this message translates to:
+  /// **'days'**
+  String get days;
+
+  /// No description provided for @times.
+  ///
+  /// In en, this message translates to:
+  /// **'Number of times the khatma'**
+  String get times;
+
+  /// No description provided for @notifications.
+  ///
+  /// In en, this message translates to:
+  /// **'Notifications'**
+  String get notifications;
+
+  /// No description provided for @app.
+  ///
+  /// In en, this message translates to:
+  /// **'App'**
+  String get app;
+
+  /// No description provided for @appearance.
+  ///
+  /// In en, this message translates to:
+  /// **'Appearance'**
+  String get appearance;
+
+  /// No description provided for @language.
+  ///
+  /// In en, this message translates to:
+  /// **'Language'**
+  String get language;
+
+  /// No description provided for @settings.
+  ///
+  /// In en, this message translates to:
+  /// **'Settings'**
+  String get settings;
+
   /// No description provided for @assalamuAlaikum.
   ///
   /// In en, this message translates to:
@@ -311,7 +353,7 @@ abstract class AppLocalizations {
   /// No description provided for @mashaAllah.
   ///
   /// In en, this message translates to:
-  /// **'MashaAllah!'**
+  /// **'Masha\'Allah!'**
   String get mashaAllah;
 
   /// No description provided for @khatmaCompleted.
@@ -353,7 +395,7 @@ abstract class AppLocalizations {
   /// No description provided for @completed.
   ///
   /// In en, this message translates to:
-  /// **'Completed'**
+  /// **'You completed'**
   String get completed;
 
   /// No description provided for @yourPlan.
@@ -485,7 +527,7 @@ abstract class AppLocalizations {
   /// No description provided for @resetCounter.
   ///
   /// In en, this message translates to:
-  /// **'Reset Counter?'**
+  /// **'Reset Counter'**
   String get resetCounter;
 
   /// No description provided for @resetConfirm.
@@ -535,12 +577,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Save'**
   String get save;
-
-  /// No description provided for @settings.
-  ///
-  /// In en, this message translates to:
-  /// **'Settings'**
-  String get settings;
 
   /// No description provided for @general.
   ///
@@ -655,12 +691,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'This will reset all your progress including khatma count, current page, and tasbeeh counters. This action cannot be undone.'**
   String get resetAllDataConfirm;
-
-  /// No description provided for @language.
-  ///
-  /// In en, this message translates to:
-  /// **'Language'**
-  String get language;
 
   /// No description provided for @languageSubtitle.
   ///
@@ -803,7 +833,7 @@ abstract class AppLocalizations {
   /// No description provided for @subhanAllah.
   ///
   /// In en, this message translates to:
-  /// **'SubhanAllah'**
+  /// **'Subhan Allah'**
   String get subhanAllah;
 
   /// No description provided for @alhamdulillah.
@@ -854,11 +884,11 @@ abstract class AppLocalizations {
   /// **'Indeed, Allah will not change the condition of a people until they change what is in themselves.'**
   String get quranVerse;
 
-  /// No description provided for @quranVerseSource.
+  /// No description provided for @tap.
   ///
   /// In en, this message translates to:
-  /// **'Surah Ar-Ra\'d: 11'**
-  String get quranVerseSource;
+  /// **'TAP HERE'**
+  String get tap;
 }
 
 class _AppLocalizationsDelegate
